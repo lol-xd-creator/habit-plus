@@ -6,3 +6,6 @@ db.sqlite3
 /staticfiles/
 .env
 .claude/
+/build/
+/dist/
+/datos/

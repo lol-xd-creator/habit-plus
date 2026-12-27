@@ -4,7 +4,26 @@ App de seguimiento de hábitos: eliges hábitos del catálogo (o creas los tuyos
 
 Django 6.1 · Django REST Framework · SQLite por defecto · frontend en JavaScript sin compilación.
 
-## Arrancar
+## Usar la versión portable (Windows)
+
+`habit-plus.exe` funciona sin instalar nada, ni siquiera Python.
+
+1. Pon `habit-plus.exe` en una carpeta propia, por ejemplo `Documentos\habit+`.
+2. Ábrelo con doble clic. Tarda unos segundos y abre la app en el navegador.
+3. Pulsa **Crear cuenta** y empieza. Deja abierta la ventana negra mientras la uses; al cerrarla, la app se detiene.
+
+- **Tus datos** quedan en la carpeta `datos`, junto al `.exe`. Para respaldarlos o pasarlos a otro equipo, cierra la app y copia la carpeta completa.
+- **Para actualizar**, cierra la app y reemplaza solo el `.exe`. Si la base de datos cambia, antes se guarda una copia en `datos`.
+- **Aviso de Windows:** el `.exe` no está firmado, así que puede aparecer "Windows protegió su PC". Si lo descargaste de una fuente en la que confías, pulsa **Más información → Ejecutar de todas formas**.
+- **Contraseña olvidada:** en una terminal, `.\habit-plus.exe changepassword tu@correo.com`.
+
+La app solo es accesible desde el mismo equipo.
+
+### Generar el `.exe`
+
+`portable\construir.bat` crea `dist\habit-plus.exe` (requiere Python 3.12 o superior). El archivo no se guarda en Git; publícalo en la sección *Releases* de GitHub.
+
+## Arrancar en modo desarrollo
 
 En Windows, haz doble clic en `iniciar.bat`. O a mano (Python 3.12 o superior):
 
@@ -26,6 +45,8 @@ Otros comandos: `manage.py demo_data` crea o reinicia una cuenta de demostració
 ## Estructura
 
 ```
+lanzador.py        programa de la versión portable
+portable/          receta e icono del .exe
 config/            configuración y rutas
 apps/accounts/     usuarios (correo + zona horaria) y autenticación
 apps/core/         marca activa y página que carga el frontend
