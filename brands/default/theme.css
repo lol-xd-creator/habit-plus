@@ -1,0 +1,43 @@
+/* Tokens de diseño de habit+. Este es el único archivo con colores, tipografía
+   y formas: el resto del CSS solo usa estas variables. Otra marca redefine las
+   que necesite en brands/<marca>/theme.css. */
+:root {
+  /* Superficies y texto */
+  --bg: #eef6f3;
+  --surface: #ffffff;
+  --surface-sunken: #e2eeea;
+  --ink: #12312f;
+  --ink-muted: #4d6865;
+  --line: #d3e3de;
+
+  /* Marca */
+  --primary: #0b6e69;
+  --primary-hover: #095a56;
+  --on-primary: #ffffff;
+  --highlight: #ffc845; /* avances y celebraciones, sobre --primary */
+  --on-highlight: #3a2a00;
+  --danger: #b3261e;
+
+  /* Colores que cada persona elige para sus hábitos */
+  --habit-coral: #ec5a34;
+  --habit-amber: #c97800;
+  --habit-leaf: #35934a;
+  --habit-teal: #0b8d86;
+  --habit-sky: #1f82cb;
+  --habit-indigo: #5465d6;
+  --habit-plum: #9a52bf;
+  --habit-rose: #d8457c;
+  --on-habit: #ffffff;
+
+  /* Tipografía */
+  --font-body: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --font-display: ui-rounded, "SF Pro Rounded", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --display-weight: 700;
+
+  /* Forma */
+  --radius-s: 10px;
+  --radius-m: 16px;
+  --radius-l: 24px;
+  --radius-pill: 999px;
+  --shadow: 0 1px 2px rgb(18 49 47 / 6%), 0 6px 20px rgb(18 49 47 / 5%);
+}

@@ -1,0 +1,19 @@
+{% load static %}<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="{{ brand.theme_color }}">
+  <title>{{ brand.name }}</title>
+  <link rel="icon" href="{{ brand.logo }}">
+  <link rel="stylesheet" href="{{ brand.base_theme }}">
+  {% if brand.theme %}<link rel="stylesheet" href="{{ brand.theme }}">{% endif %}
+  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+  {{ brand|json_script:"brand" }}
+  <script type="module" src="{% static 'js/main.js' %}"></script>
+</head>
+<body>
+  <div id="app"><noscript>{{ brand.name }} necesita JavaScript para funcionar.</noscript></div>
+  <div id="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>

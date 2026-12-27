@@ -1,0 +1,18 @@
+/* Marca de ejemplo: copia esta carpeta para crear la tuya. */
+:root {
+  --bg: #f4f4f6;
+  --surface-sunken: #e6e6eb;
+  --ink: #1d1b2e;
+  --ink-muted: #5b596b;
+  --line: #d9d9e0;
+  --primary: #1d1b2e;
+  --primary-hover: #35324f;
+  --highlight: #ff8a5c;
+  --on-highlight: #2b0f00;
+  --font-display: Georgia, "Times New Roman", serif;
+  --radius-s: 3px;
+  --radius-m: 4px;
+  --radius-l: 6px;
+  --radius-pill: 4px;
+  --shadow: none;
+}
